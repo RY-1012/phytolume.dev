@@ -242,6 +242,5 @@ Your Name - [@yourtwitter](https://twitter.com/yourtwitter)
 
 Project Link: [https://github.com/yourusername/phytolume.dev](https://github.com/yourusername/phytolume.dev)
 
----
 
 **Made with 💚 and Three.js**
